@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_wmds_dispatch_sheet,wmds.dispatch.sheet,model_wmds_dispatch_sheet,,1,1,1,1
+access_wmds_dispatch_session_user,wmds.dispatch.session.user,model_wmds_dispatch_session,base.group_user,1,1,1,0
+access_wmds_dispatch_session_line_user,wmds.dispatch.session.line.user,model_wmds_dispatch_session_line,base.group_user,1,1,1,0
